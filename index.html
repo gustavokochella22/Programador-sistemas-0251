@@ -3,74 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aula 03 - Programador de Sistemas</title>
+    <title>HTML Semântico</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <h1>Comandos Essenciais</h1>
-    <hr>
-    <h3>Comandos do Sistema</h3>
-    <ul>
-        <li>
-            <code>cd &lt;Pasta-Desejada&gt;</code>
-        </li>
-        <li>
-            <dd>
-                O comando CD é utilizado para acessar pastas.
-            </dd>
-        </li>
-        <li>
-            <code>cd &lt; .. &gt;</code>
-        </li>
-        <li>
-            <dd>
-                O comando CD com o .. é utilizado para voltar uma pasta
-            </li>
-        </dd>
-        <li>
-            <code>cls</code>
-        </li>
-        <li>
-            <dd>Limpa o terminal de comandos do Windows</dd>
-        </li>
-    </ul>
+<body class="corpo-semantico">
+    <!-- O header ele aparece para o usuário, já o head é onde há configurações, não fica visível ao usuário. -->
+    <header class="cabecalho">
+        <a href="#" class="contato-cabecalho">Contato</a>
+        <!-- O nav é uma tag que abre um menu de navegação. -->
+        <nav class="navegacao-cabecalho">
+            <ul class="lista-navegacao">
+                <!-- Alt + Shift + Selecionar com o mouse. -->
+                <li><a href="#" class="link-navegacao">Serviços</a></li>
+                <li><a href="#" class="link-navegacao">Portfólio</a></li>
+                <li><a href="#" class="link-navegacao">Equipe</a></li>
+                <li><a href="#" class="link-navegacao">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <hr>
+    <main class="corpo-principal">
+        
+    </main>
 
-    <h3>Comandos git</h3>
-    <ol>
-        <li><code>git init</code> <br>
-            O comando 'git init' inicializa um repositório.</li>
-        <li><code>git add &lt; Arquivo-desejado &gt; ou git add .</code> <br>
-            O comando 'git add' adiciona o arquivo ou pasta ao versionamento, permitindo-nos versionar o código e modificações.</li>
-        <li><code>git commit -m "mensagem-ou-contexto"</code> <br> 
-            O comando 'git commit' é utilizado para enviar/salvar um novo versionamento do código/arquivo. -m dentro desse comando nos possibilita adicionar uma mensagem (-m -> message).</li>
-        <li>
-            <code>git branch -M main ou git branch -M &lt;nome-branch&gt;</code> <br> O comando git branch serve para verificar e mudar de ramificação dentro do repositório.
-        </li>
-     </ol>
-
-    <hr>
-
-    <h3>Comandos Github</h3>
-    
-    <ol>
-        <li>
-            <code>git remote add origin &lt;url-repositorio&gt;</code> <br>
-            O comando git remote add cria o vínculo do repostório local com o repositório na nuvem, permitindo-nos enviar atualizações.
-        </li>
-        <li>
-            <code>git push ou git push origin &lt;ramificação/branch&gt;</code> <br>
-            O comando git push enviar/empurra o código para a nuvem.
-        </li>
-        <li>
-            <code>git pull ou git pull origin &lt;ramificação/branch&gt;</code> <br>
-            O comando git pull pegar/puxar as modificações do código e trazer para o repositório atual.
-        </li>
-        <li>
-            <code>git checkout -b &lt;branch&gt;</code> <br>
-            O comando git checkout combinado com o -b, permite criar ramificações/branchs diferentes. Porém o git checkout &lt;branch&gt; por si próprio muda de ramificação.
-        </li>
-    </ol>
+    <footer></footer>
 </body>
 </html>
