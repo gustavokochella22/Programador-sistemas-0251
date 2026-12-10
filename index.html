@@ -8,11 +8,11 @@
 </head>
 <body class="corpo-semantico">
     <!-- O header ele aparece para o usuário, já o head é onde há configurações, não fica visível ao usuário. -->
-    <header class="cabecalho">
-        <a href="#" class="contato-cabecalho">Contato</a>
+    <header>
+        <a href="#">Contato</a>
         <!-- O nav é uma tag que abre um menu de navegação. -->
-        <nav class="navegacao-cabecalho">
-            <ul class="lista-navegacao">
+        <nav>
+            <ul class="header-ul-links-navegacao">
                 <!-- Alt + Shift + Selecionar com o mouse. -->
                 <li><a href="#" class="link-navegacao">Serviços</a></li>
                 <li><a href="#" class="link-navegacao">Portfólio</a></li>
@@ -22,23 +22,75 @@
         </nav>
     </header>
 
-    <main class="corpo-principal">
-        <section class="hero-principal">
-            <div class="hero-texto">
+    <main>
+        <section class="hero-section-principal">
+            <div class="hero-div-texto">
                 <h2 class="hero-h2">Engenharia de Alta <br><span class="hero-h2-destaque">Performance</span></h2>
                 <p class="hero-p">Arquitetura de software escalável e soluções em nuvem para <br> startups de alto crescimento e corporações visionárias.</p>
                 <div class="hero-div-iniciar-projeto">
-                    <a href="#" class="hero-iniciar-projeto">Iniciar projeto</a>
+                    <a href="#" class="hero-a-iniciar-projeto">Iniciar projeto</a>
                 </div>
             </div>
-            <div class="hero-div-imagem">
+            <div class="hero-div-img">
                 <div>
-                    <img class="hero-imagem" src="https://anoregam.org.br/wp-content/uploads/2021/11/qual-a-tecnologia.jpg" alt="">
+                    <img class="hero-img" src="https://www.pr.senac.br/cursos/cursos_images/m/tecnico_em_informatica_263903901.jpg" alt="">
                 </div>
+            </div>
+        </section>
+        <section class="apresentacao-section">
+             <div class="apresentacao-div-imagem">
+                <img class="apresentacao-div-img-imagem" src="./assets/img/senac.png" alt="Senac PR">
+            </div>
+            <div class="apresentacao-div-topicos">
+                <h2 class="apresentacao-h2-subtitulo">Sobre Nós</h2>
+                <p class="apresentacao-p-descricao">O Senac (Serviço Nacional de Aprendizagem Comercial) é uma instituição privada sem fins lucrativos criada em 10 de janeiro de 1946, focada na educação profissional voltada ao Comércio de Bens, Serviços e Turismo. Integrante do Sistema S e administrado pela Confederação Nacional do Comércio (CNC), oferece cursos presenciais e a distância — da formação inicial e técnica até graduação e pós-graduação — em todo o Brasil.</p>
+                <ul class="apresentacao-ul">
+                    <li class="apresentacao-li-topico">
+                        <span>
+                            <img class="apresentacao-span-icone" src="./assets/img/cloud.png" alt="Desenvolvimento de Software">
+                        </span>
+                        <span class="apresentacao-span-texto">
+                            Programador de Sistemas - Programa Gratuidade Senac (PSG)
+                        </span>
+                    </li>
+                    <li class="apresentacao-li-topico">
+                        <span>
+                            <img class="apresentacao-span-icone" src="./assets/img/ead.png" alt="Acesso de qualquer lugar com o EAD">
+                        </span>
+                        <span class="apresentacao-span-texto">
+                            Programas de cursos EAD e Presencial.
+                        </span>
+                    </li>
+                    <li class="apresentacao-li-topico">
+                        <span>
+                            <img class="apresentacao-span-icone" src="./assets/img/aprendizagem.png" alt="Aprendizagem prática contínua.">
+                        </span>
+                        <span class="apresentacao-span-texto">
+                            Práticas guiadas, com cenários do mercado de trabalho.
+                        </span>
+                    </li>
+                </ul>
             </div>
         </section>
     </main>
 
-    <footer></footer>
+    <footer>
+        <div class="footer-div-links">
+            <div>
+                <img style="width:200px" class="footer-img-logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmHuV7D3yG-OB-3wtCM-d9SzxG31fN0MDaTaROmbDeYB_3gFOL54Lkl8Iu&s=10" alt="Logo Senac">
+            </div>
+            <div class="footer-div-lista-links">
+                <ul class="footer-ul-lista-links">
+                    <li><a href="#">Senac PR</a></li>
+                    <li><a href="#">Cursos</a></li>
+                    <li><a href="#">Trabalhe conosco</a></li>
+                    <li><a href="#">Faculdade</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-div-texto">
+            <p>SENAC PR® - 2026</p>
+        </div>
+    </footer>
 </body>
 </html>

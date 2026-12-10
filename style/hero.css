@@ -1,71 +1,93 @@
+/* VARIÁVEIS */
 :root{
     --cinza-texto: rgb(186, 186, 186);
 }
 
-/* section */
-.hero-principal{
+
+
+/* SESSÃO INTEIRA */
+.hero-section-principal{
     padding: 120px 24px;
-    size: 50px 50px;
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 64px;
+    gap: 3em;
 }
 
-/* div */
-.hero-texto{
+/* DIV TEXTO (LADO ESQUERDO) */
+.hero-div-texto{
     margin: 20px;
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
 }
 
+/* TÍTULO */
 .hero-h2{
     letter-spacing: -0.06em;
     font-size: 64px;
     color: rgb(255, 255, 255);
 }
 
+/* SPAN DE DESTAQUE NO TÍTULO */
 .hero-h2-destaque{
     letter-spacing: -0.06em;
     font-size: 80px;
     color: var(--azul-destaque);
 }
 
+/* TEXTO */
 .hero-p{
     font-family: var(--fonte-montserrat);
     font-size: 28px;
     font-weight: 400;
     line-height: 1;
-    color: var(--cinza-texto);
+    color: white;
     letter-spacing: -0.06em;
 }
 
-/* a */
-.hero-iniciar-projeto{
+/* BOTÃO "INICIAR PROJETO" */
+.hero-a-iniciar-projeto{
     font-size: 36px;
     color: rgb(255, 255, 255);
     background-color: var(--azul-destaque);
     border-radius: 22px;
     padding: 8px 16px;
     cursor: crosshair;
+    transition: 600ms;
+}
+.hero-a-iniciar-projeto:hover{
+    background-color: var(--cor-fundo-laranja);
+    transform: translateX(20px);
+    transition: 300ms;
+}
+.hero-a-iniciar-projeto:active{
+    color: var(--azul-destaque);
 }
 
+/* DIV DO BOTÃO "INICIAR PROJETO */
 .hero-div-iniciar-projeto{
     display: flex;
     padding: 8px 0;
 }
 
-.hero-div-imagem{
+/* DIV DA IMAGEM (LADO DIREITO) */
+.hero-div-img{
     display: flex;
     justify-content: center;
 }
 
-.hero-imagem{
-    /* padding: 1rem; */
+/* IMAGEM (LADO DIREITO) */
+.hero-img{
+    width: 700px;
     border-radius: 2rem;
     z-index: 10;
     aspect-ratio: 16/9;
     object-fit: cover;
-    border: white 12px solid;
+    border: white 24px solid;
+    transition: 1s;
+}
+.hero-img:hover{
+    transform: translateY(12px);
+    border-color: var(--azul-destaque);
 }

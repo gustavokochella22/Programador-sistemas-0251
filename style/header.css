@@ -1,21 +1,26 @@
+/* ITEM DE LISTA */
 li{
     font-size: 30px;
     list-style: none;
 }
+
+/* BOTÕES DE LINK */
 a{
     font-size: 30px;
     text-decoration: none;
-    color: var(--azul-destaque);
+    color: var(--cor-fundo-laranja);
 }
 
-.cabecalho{
+/* HEADER */
+header{
     display: flex;
     background: var(--cor-fundo-branca);
     justify-content: space-between;
     padding: 12px;
 }
 
-.lista-navegacao{
+/* LISTA DE BOTÕES DE NAVEGAÇÃO */
+.header-ul-links-navegacao{
     display: flex;
     gap: 12px;
 }
