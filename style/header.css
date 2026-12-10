@@ -1,0 +1,21 @@
+li{
+    font-size: 30px;
+    list-style: none;
+}
+a{
+    font-size: 30px;
+    text-decoration: none;
+    color: var(--azul-destaque);
+}
+
+.cabecalho{
+    display: flex;
+    background: var(--cor-fundo-branca);
+    justify-content: space-between;
+    padding: 12px;
+}
+
+.lista-navegacao{
+    display: flex;
+    gap: 12px;
+}

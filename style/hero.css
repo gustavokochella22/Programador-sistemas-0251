@@ -1,0 +1,71 @@
+:root{
+    --cinza-texto: rgb(186, 186, 186);
+}
+
+/* section */
+.hero-principal{
+    padding: 120px 24px;
+    size: 50px 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 64px;
+}
+
+/* div */
+.hero-texto{
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.hero-h2{
+    letter-spacing: -0.06em;
+    font-size: 64px;
+    color: rgb(255, 255, 255);
+}
+
+.hero-h2-destaque{
+    letter-spacing: -0.06em;
+    font-size: 80px;
+    color: var(--azul-destaque);
+}
+
+.hero-p{
+    font-family: var(--fonte-montserrat);
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 1;
+    color: var(--cinza-texto);
+    letter-spacing: -0.06em;
+}
+
+/* a */
+.hero-iniciar-projeto{
+    font-size: 36px;
+    color: rgb(255, 255, 255);
+    background-color: var(--azul-destaque);
+    border-radius: 22px;
+    padding: 8px 16px;
+    cursor: crosshair;
+}
+
+.hero-div-iniciar-projeto{
+    display: flex;
+    padding: 8px 0;
+}
+
+.hero-div-imagem{
+    display: flex;
+    justify-content: center;
+}
+
+.hero-imagem{
+    /* padding: 1rem; */
+    border-radius: 2rem;
+    z-index: 10;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    border: white 12px solid;
+}
