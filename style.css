@@ -10,10 +10,10 @@
 
 /* VARIÁVEIS */
 :root{
-    --cor-fundo-branca:#f4f4f4;
+    --cor-fundo-branca:#f3f3f3;
     --fonte-montserrat: "Montserrat", sans-serif;
 
-    --cor-fundo-cinza: #dadada;
+    --cor-fundo-cinza: #aeaeae;
     --fonte-josefin: "Josefin Sans", sans-serif;
 
     --azul-destaque: rgb(61, 154, 235);
