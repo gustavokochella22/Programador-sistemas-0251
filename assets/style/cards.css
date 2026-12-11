@@ -1,0 +1,60 @@
+.cards-section{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px 20%;
+}
+
+.cards-section h2, .cards-section h3{
+    color: var(--cor-preta);
+}
+
+.cards-section h2{
+    font-size: 28px;
+    padding-left: 4px;
+}
+
+.cards-section h3{
+    font-size: 14px;
+}
+
+.cards-div-explore-noir{
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.cards-div-explore-noir div{
+    margin-top: 30px;
+}
+
+.cards-nav{
+    display: flex;
+    gap: 10px;
+}
+
+.cards-div-card{
+    background-color: rgb(220, 220, 220);
+    width: 200px;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: end;
+}
+
+.cards-div-card-bottom{
+    width: 100%;
+    height: 15%;
+    min-height: 35px;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+}
+
+.cards-div-card-bottom p{
+    font-size: 12px;
+}

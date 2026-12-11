@@ -1,0 +1,78 @@
+.header-div-anuncio{
+    background-color: var(--cor-preta);
+    color: var(--cor-branca);
+    padding: 10px;
+}
+
+.header-div-anuncio p{
+    text-align: center;
+    font-size: 10px;
+    letter-spacing: 1.8px;
+}
+
+header{
+    background-color: var(--cor-branca);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    padding: 16px 20%;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.header-div-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1440px;
+    max-height: 20px;
+    margin: 0 auto;
+    padding: 0 5%;
+}
+
+.header-nav-grupo-botoes, .header-div-actions{
+    display: flex;
+    align-items: center;
+    gap: 24px
+}
+
+.header-nav-grupo-botoes a, .header-div-actions a{
+    position: relative;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.header-nav-grupo-botoes a::after{
+    position: absolute;
+    right: 0;
+    bottom: -7px;
+    left: 0;
+    height: 1px;
+    background-color: var(--cor-preta);
+    content: "";
+    transform: scaleX(0);
+    transition: transform 0.25s ease;
+}
+
+.header-nav-grupo-botoes a:hover::after{
+    transform: scaleX(1);
+}
+
+.header-div-actions a{
+    transition: 0.25s;
+}
+
+.header-div-actions a:hover{
+    color: #888888;
+}
+
+.header-a-marca{
+    font-size: 27px;
+    font-weight: 900;
+    letter-spacing: -2px;
+    flex-shrink: 0;
+}
+
+.header-a-marca span{
+    color: #777777
+}
