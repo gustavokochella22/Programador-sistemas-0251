@@ -20,7 +20,7 @@
 
 # print("Realize o seu cadastro:")
 # nome = input("Digite o seu nome: ")
-# idade = input("Digite a sua idade: ")
+# idade = int(input("Digite a sua idade: "))
 # email = input("Digite o seu e-mail: ")
 
 # ATIVIDADE 4 #
@@ -32,18 +32,29 @@
 #         self.quantidade = quantidade
 #         self.disponivel = disponivel
 #     def __str__(self):
-#         return f"O produto {self.nome} custa {self.preco} reais e está {self.disponivel} com {self.quantidade} em estoque"
+#         return f"O produto {self.nome} custa {self.preco} reais e está {self.esta_disponivel} com {self.quantidade} em estoque"
 
-# produto_01 = Produto("Teclado", 100, 5, "disponível")
+#     @property
+#     def esta_disponivel(self):
+#         return "disponivel" if self.disponivel else "indisponível"
+
+
+# produto_01 = Produto("Teclado", 100, 5, True)
 # print(produto_01)
 
 # ATIVIDADE 5 #
 
-# notas_alunos = {"João": 10}
-
-# def pegar_nota_aluno(aluno):
-#     return f"A nota do aluno {aluno} é {notas_alunos[aluno]}."
-# print(pegar_nota_aluno("João"))
+# quantidade_de_alunos = int(input("Digite a quantidade de alunos que fizeram a prova: "))
+# notas = []
+# if (quantidade_de_alunos > 0):
+#     for i in range(quantidade_de_alunos):
+#         nome = input("Digite o nome do aluno: ")
+#         nota = float(input("Digite a nota do aluno: "))
+#         notas.append(nota)
+#         print("Nota adicionada a média.")
+# else:
+#     print("Necessário ter alunos.")
+# print(f"Média das notas: {sum(notas)/quantidade_de_alunos}")
 
 # ATIVIDADE 6 #
 
@@ -61,5 +72,5 @@
 
 # ATIVIDADE 7 #
 
-situacao = {"estudando": True, "trabalhando": False}
-print(situacao["estudando"], situacao["trabalhando"])
+# situacao = {"estudando": True, "trabalhando": False}
+# print(situacao["estudando"], situacao["trabalhando"])
