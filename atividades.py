@@ -30,16 +30,21 @@
 #         self.nome = nome
 #         self.preco = preco
 #         self.quantidade = quantidade
-#         self.disponivel = disponivel
+#         self._disponivel = disponivel
 #     def __str__(self):
-#         return f"O produto {self.nome} custa {self.preco} reais e está {self.esta_disponivel} com {self.quantidade} em estoque"
+#         return f"O produto {self.nome} custa {self.preco} reais e está {self.disponivel} com {self.quantidade} em estoque"
 
 #     @property
-#     def esta_disponivel(self):
-#         return "disponivel" if self.disponivel else "indisponível"
+#     def disponivel(self):
+#         return "disponivel" if self._disponivel else "indisponível"
+#     @disponivel.setter
+#     def disponivel(self, valor):
+#         if type(valor) is bool:
+#             self._disponivel = valor
 
 
 # produto_01 = Produto("Teclado", 100, 5, True)
+# produto_01.disponivel = False
 # print(produto_01)
 
 # ATIVIDADE 5 #
