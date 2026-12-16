@@ -104,9 +104,9 @@
 
 # OPERADORES LÓGICOS #
 
-# E (uma coisa E outra): and
-isso_e_aquilo = True and False
-# OU (uma coisa OU outra): ou
-isso_ou_aquilo = True or False
-# NÃO (NÃO alguma coisa): not
-nao_isso = not True # O not inverte os booleanos.
+# # E (uma coisa E outra): and
+# isso_e_aquilo = True and False
+# # OU (uma coisa OU outra): ou
+# isso_ou_aquilo = True or False
+# # NÃO (NÃO alguma coisa): not
+# nao_isso = not True # O not inverte os booleanos

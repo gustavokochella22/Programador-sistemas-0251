@@ -1,3 +1,4 @@
+# Classe Aluno contendo informações sobre avaliações, média, estado de aprovação e entre outras.
 class Aluno():
     alunos = []
     media_para_aprovar = 6
@@ -29,7 +30,7 @@ class Aluno():
             dicionario[aluno.nome] = aluno.media
         return dicionario
 
-# Classe avaliações contendo uma lista de notas
+# Classe Avaliações contendo uma lista de notas
 class Avaliacoes():
     def __init__(self, notas):
         self.notas = notas
