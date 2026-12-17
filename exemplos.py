@@ -83,9 +83,15 @@
 # resto_de_divisao = potencia % soma
 # print(resto_de_divisao)
 
-# # Extra: limitar casas decimais com string
+# # Extra:
+
+# Limitar casas decimais com string
 # divisao_limitada = f"{(1/3):.3f}" # O número antes do f indica quantas casas decimais do float.
 # print(divisao_limitada)
+
+# Mínimo de dígitos de um int (:02)
+# num = 5
+# str = f"{num:02}"" # O número depois do 0 indica o mínimo de digitos.
 
 # # Igual (valor): ==
 # igual_valor = 10 == 10
@@ -106,7 +112,16 @@
 
 # # E (uma coisa E outra): and
 # isso_e_aquilo = True and False
-# # OU (uma coisa OU outra): ou
+# # OU (uma coisa OU outra): or
 # isso_ou_aquilo = True or False
 # # NÃO (NÃO alguma coisa): not
 # nao_isso = not True # O not inverte os booleanos
+
+# IF #
+
+# if (condicao):
+#   [codigo]
+# elif (outra_condicao):
+#   [codigo]
+# else:
+#   [codigo]
